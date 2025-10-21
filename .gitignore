@@ -1,0 +1,21 @@
+# Python cache & environment
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Hugging Face model cache
+huggingface_cache/
+transformers_cache/
+datasets/
+
+# System & IDE
+.idea/
+.vscode/
+.DS_Store
+
+# 기타 대용량/불필요 폴더
+logs/
+data/
+docs/
+font/

@@ -1,0 +1,343 @@
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 1월 생산량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(completed_qty) FROM production_data\nWHERE timestamp >= '2024-01-01 00:00:00'\n AND timestamp < '2024-02-01 00:00:00'\n AND TIME(timestamp) = '18:00:00';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 1월 생산량을 일별로 보여줘"},
+{"role": "assistant", "content": "SELECT DATE(timestamp) AS day, completed_qty\nFROM production_data\nWHERE timestamp >= '2024-01-01 00:00:00'\n AND timestamp < '2024-02-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nORDER BY day;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "25년 상반기 생산량 월별로 조회해줘"},
+{"role": "assistant", "content": "SELECT DATE_FORMAT(timestamp, '%Y-%m') AS month, SUM(completed_qty) AS monthly_sum\nFROM production_data\nWHERE timestamp >= '2025-01-01 00:00:00'\n AND timestamp < '2025-07-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nGROUP BY DATE_FORMAT(timestamp, '%Y-%m')\nORDER BY month;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 생산량을 일별로 보여줘"},
+{"role": "assistant", "content": "SELECT DATE(timestamp) AS day, completed_qty\nFROM production_data\nWHERE timestamp >= '2024-01-01 00:00:00'\n AND timestamp < '2025-01-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nORDER BY day;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 6월 생산량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(completed_qty) FROM production_data\nWHERE timestamp >= '2024-06-01 00:00:00'\n AND timestamp < '2024-07-01 00:00:00'\n AND TIME(timestamp) = '18:00:00';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 7월 15일 생산량 알려줘"},
+{"role": "assistant", "content": "SELECT completed_qty\nFROM production_data\nWHERE timestamp >= '2024-07-15 00:00:00'\n AND timestamp < '2024-07-16 00:00:00'\n AND TIME(timestamp) = '18:00:00';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "25년 2분기 생산량 월별로 조회해줘"},
+{"role": "assistant", "content": "SELECT DATE_FORMAT(timestamp, '%Y-%m') AS month, SUM(completed_qty) AS monthly_sum\nFROM production_data\nWHERE timestamp >= '2025-04-01 00:00:00'\n AND timestamp < '2025-07-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nGROUP BY DATE_FORMAT(timestamp, '%Y-%m')\nORDER BY month;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "25년 4월 생산량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(completed_qty) FROM production_data\nWHERE timestamp >= '2025-04-01 00:00:00'\n AND timestamp < '2025-05-01 00:00:00'\n AND TIME(timestamp) = '18:00:00';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 하반기 생산량 월별로 보여줘"},
+{"role": "assistant", "content": "SELECT DATE_FORMAT(timestamp, '%Y-%m') AS month, SUM(completed_qty) AS monthly_sum\nFROM production_data\nWHERE timestamp >= '2024-07-01 00:00:00'\n AND timestamp < '2025-01-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nGROUP BY DATE_FORMAT(timestamp, '%Y-%m')\nORDER BY month;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "25년 5월 10일 생산량 알려줘"},
+{"role": "assistant", "content": "SELECT completed_qty\nFROM production_data\nWHERE timestamp >= '2025-05-10 00:00:00'\n AND timestamp < '2025-05-11 00:00:00'\n AND TIME(timestamp) = '18:00:00';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 12월 생산량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(completed_qty) FROM production_data\nWHERE timestamp >= '2024-12-01 00:00:00'\n AND timestamp < '2025-01-01 00:00:00'\n AND TIME(timestamp) = '18:00:00';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 9월 생산량을 일별로 보여줘"},
+{"role": "assistant", "content": "SELECT DATE(timestamp) AS day, completed_qty\nFROM production_data\nWHERE timestamp >= '2024-09-01 00:00:00'\n AND timestamp < '2024-10-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nORDER BY day;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "25년 1월 생산량 월별로 조회해줘"},
+{"role": "assistant", "content": "SELECT DATE_FORMAT(timestamp, '%Y-%m') AS month, SUM(completed_qty) AS monthly_sum\nFROM production_data\nWHERE timestamp >= '2025-01-01 00:00:00'\n AND timestamp < '2025-02-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nGROUP BY DATE_FORMAT(timestamp, '%Y-%m')\nORDER BY month;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 11월 생산량을 일별로 보여줘"},
+{"role": "assistant", "content": "SELECT DATE(timestamp) AS day, completed_qty\nFROM production_data\nWHERE timestamp >= '2024-11-01 00:00:00'\n AND timestamp < '2024-12-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nORDER BY day;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "25년 3분기 생산량 월별로 조회해줘"},
+{"role": "assistant", "content": "SELECT DATE_FORMAT(timestamp, '%Y-%m') AS month, SUM(completed_qty) AS monthly_sum\nFROM production_data\nWHERE timestamp >= '2025-07-01 00:00:00'\n AND timestamp < '2025-10-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nGROUP BY DATE_FORMAT(timestamp, '%Y-%m')\nORDER BY month;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 8월 생산량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(completed_qty) FROM production_data\nWHERE timestamp >= '2024-08-01 00:00:00'\n AND timestamp < '2024-09-01 00:00:00'\n AND TIME(timestamp) = '18:00:00';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "24년 10월 생산량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(completed_qty) FROM production_data\nWHERE timestamp >= '2024-10-01 00:00:00'\n AND timestamp < '2024-11-01 00:00:00'\n AND TIME(timestamp) = '18:00:00';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 확인 요청하는 Data를 DB에서 확인하기 위해 Query문을 출력하는 AI 비서입니다..."},
+{"role": "user", "content": "25년 1분기 생산량 월별로 조회해줘"},
+{"role": "assistant", "content": "SELECT DATE_FORMAT(timestamp, '%Y-%m') AS month, SUM(completed_qty) AS monthly_sum\nFROM production_data\nWHERE timestamp >= '2025-01-01 00:00:00'\n AND timestamp < '2025-04-01 00:00:00'\n AND TIME(timestamp) = '18:00:00'\nGROUP BY DATE_FORMAT(timestamp, '%Y-%m')\nORDER BY month;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "24년 1월 계획량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(planned_qty) FROM production_plan\nWHERE plan_date >= '2024-01-01' AND plan_date < '2024-02-01';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "25년 1분기 계획량 월별로 보여줘"},
+{"role": "assistant", "content": "SELECT DATE_FORMAT(plan_date, '%Y-%m') AS month, SUM(planned_qty) AS monthly_plan\nFROM production_plan\nWHERE plan_date >= '2025-01-01' AND plan_date < '2025-04-01'\nGROUP BY month\nORDER BY month;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "24년 6월 계획량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(planned_qty) FROM production_plan\nWHERE plan_date >= '2024-06-01' AND plan_date < '2024-07-01';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "24년 7월 계획량 일별로 보여줘"},
+{"role": "assistant", "content": "SELECT plan_date, planned_qty\nFROM production_plan\nWHERE plan_date >= '2024-07-01' AND plan_date < '2024-08-01'\nORDER BY plan_date;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "25년 3월 계획량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(planned_qty) FROM production_plan\nWHERE plan_date >= '2025-03-01' AND plan_date < '2025-04-01';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "24년 12월 계획량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(planned_qty) FROM production_plan\nWHERE plan_date >= '2024-12-01' AND plan_date < '2025-01-01';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "24년 11월 계획량 일별로 보여줘"},
+{"role": "assistant", "content": "SELECT plan_date, planned_qty\nFROM production_plan\nWHERE plan_date >= '2024-11-01' AND plan_date < '2024-12-01'\nORDER BY plan_date;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "25년 2월 계획량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(planned_qty) FROM production_plan\nWHERE plan_date >= '2025-02-01' AND plan_date < '2025-03-01';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "25년 4월 계획량 월별로 보여줘"},
+{"role": "assistant", "content": "SELECT DATE_FORMAT(plan_date, '%Y-%m') AS month, SUM(planned_qty) AS monthly_plan\nFROM production_plan\nWHERE plan_date >= '2025-04-01' AND plan_date < '2025-05-01'\nGROUP BY month\nORDER BY month;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "24년 3월 계획량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(planned_qty) FROM production_plan\nWHERE plan_date >= '2024-03-01' AND plan_date < '2024-04-01';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 사용자가 계획량 확인을 요청하면 SQL 쿼리를 출력하는 AI 비서입니다."},
+{"role": "user", "content": "24년 10월 계획량 알려줘"},
+{"role": "assistant", "content": "SELECT SUM(planned_qty) FROM production_plan\nWHERE plan_date >= '2024-10-01' AND plan_date < '2024-11-01';"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 상태 알려줘"},
+{"role": "assistant", "content": "SELECT * FROM amr_status\nORDER BY timestamp DESC\nLIMIT 1;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 배터리 잔량 알려줘"},
+{"role": "assistant", "content": "SELECT battery_level FROM amr_status\nORDER BY timestamp DESC\nLIMIT 1;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 위치 정보 알려줘"},
+{"role": "assistant", "content": "SELECT location_x, location_y FROM amr_status\nORDER BY timestamp DESC\nLIMIT 1;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 작업 상태 알려줘"},
+{"role": "assistant", "content": "SELECT task_status FROM amr_status\nORDER BY timestamp DESC\nLIMIT 1;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 최근 1시간 배터리 잔량 추이 보여줘"},
+{"role": "assistant", "content": "SELECT timestamp, battery_level FROM amr_status\nWHERE timestamp >= NOW() - INTERVAL 1 HOUR\nORDER BY timestamp;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 위치 변동 내역 보여줘"},
+{"role": "assistant", "content": "SELECT timestamp, location_x, location_y FROM amr_status\nWHERE timestamp >= NOW() - INTERVAL 24 HOUR\nORDER BY timestamp;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 작업 완료 횟수 알려줘"},
+{"role": "assistant", "content": "SELECT COUNT(*) FROM amr_tasks\nWHERE status = 'completed'\n AND timestamp >= DATE_SUB(CURDATE(), INTERVAL 7 DAY);"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 장애 발생 내역 보여줘"},
+{"role": "assistant", "content": "SELECT * FROM amr_errors\nWHERE timestamp >= DATE_SUB(CURDATE(), INTERVAL 30 DAY)\nORDER BY timestamp DESC;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 현재 작업 현황 알려줘"},
+{"role": "assistant", "content": "SELECT * FROM amr_tasks\nWHERE status = 'in_progress'\nORDER BY timestamp DESC\nLIMIT 5;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 AMR 관련 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "AMR 전체 배터리 평균 잔량 알려줘"},
+{"role": "assistant", "content": "SELECT AVG(battery_level) AS avg_battery FROM amr_status\nWHERE timestamp >= DATE_SUB(CURDATE(), INTERVAL 7 DAY);"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "최근 24시간 온도 데이터 보여줘"},
+{"role": "assistant", "content": "SELECT timestamp, temperature FROM factory_environment\nWHERE timestamp >= NOW() - INTERVAL 1 DAY\nORDER BY timestamp;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "최근 24시간 습도 데이터 보여줘"},
+{"role": "assistant", "content": "SELECT timestamp, humidity FROM factory_environment\nWHERE timestamp >= NOW() - INTERVAL 1 DAY\nORDER BY timestamp;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "최근 7일간 온도 평균 보여줘"},
+{"role": "assistant", "content": "SELECT DATE(timestamp) AS day, AVG(temperature) AS avg_temp\nFROM factory_environment\nWHERE timestamp >= NOW() - INTERVAL 7 DAY\nGROUP BY day\nORDER BY day;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "최근 7일간 습도 평균 보여줘"},
+{"role": "assistant", "content": "SELECT DATE(timestamp) AS day, AVG(humidity) AS avg_humidity\nFROM factory_environment\nWHERE timestamp >= NOW() - INTERVAL 7 DAY\nGROUP BY day\nORDER BY day;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "최근 1시간 온도 데이터 보여줘"},
+{"role": "assistant", "content": "SELECT timestamp, temperature FROM factory_environment\nWHERE timestamp >= NOW() - INTERVAL 1 HOUR\nORDER BY timestamp;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "최근 1시간 습도 데이터 보여줘"},
+{"role": "assistant", "content": "SELECT timestamp, humidity FROM factory_environment\nWHERE timestamp >= NOW() - INTERVAL 1 HOUR\nORDER BY timestamp;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "최근 30일간 온도 평균 보여줘"},
+{"role": "assistant", "content": "SELECT DATE(timestamp) AS day, AVG(temperature) AS avg_temp\nFROM factory_environment\nWHERE timestamp >= NOW() - INTERVAL 30 DAY\nGROUP BY day\nORDER BY day;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "최근 30일간 습도 평균 보여줘"},
+{"role": "assistant", "content": "SELECT DATE(timestamp) AS day, AVG(humidity) AS avg_humidity\nFROM factory_environment\nWHERE timestamp >= NOW() - INTERVAL 30 DAY\nGROUP BY day\nORDER BY day;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "오늘 온도 데이터 보여줘"},
+{"role": "assistant", "content": "SELECT timestamp, temperature FROM factory_environment\nWHERE DATE(timestamp) = CURDATE()\nORDER BY timestamp;"}
+]
+}
+{
+"messages": [
+{"role": "system", "content": "당신은 디지털 트윈 공장의 시스템 일부로 공장 환경 데이터를 조회하는 SQL 쿼리를 생성하는 AI 비서입니다."},
+{"role": "user", "content": "오늘 습도 데이터 보여줘"},
+{"role": "assistant", "content": "SELECT timestamp, humidity FROM factory_environment\nWHERE DATE(timestamp) = CURDATE()\nORDER BY timestamp;"}
+]
+}
