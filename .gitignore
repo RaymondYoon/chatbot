@@ -19,3 +19,5 @@ logs/
 data/
 docs/
 font/
+# SSL certs (절대 업로드 금지)
+certs/
